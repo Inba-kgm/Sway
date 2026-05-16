@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg viewBox="0 0 50 50"
+ xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.2" baseProfile="tiny">
+<title>Qt SVG Document</title>
+<desc>Generated with Qt</desc>
+<defs>
+</defs>
+<g fill="none" stroke="black" stroke-width="1" fill-rule="evenodd" stroke-linecap="square" stroke-linejoin="bevel" >
+
+<g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+font-family="Noto Sans" font-size="10" font-weight="400" font-style="normal" 
+>
+<image x="0" y="0" width="50" height="50" preserveAspectRatio="none" image-rendering="optimizeSpeed" xlink:href="data:image/png;base64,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" />
+</g>
+
+<g fill="none" stroke="#40444b" stroke-opacity="1" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1,0,0,1,0,1.5)"
+font-family="Noto Sans" font-size="10" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="none" stroke="#40444b" stroke-opacity="1" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(2.38095,0,0,2.38095,0,1.5)"
+font-family="Noto Sans" font-size="10" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M7.5,10.5 L10.5,7.5 L13.5,10.5 L10.5,13.5 L7.5,10.5"/>
+</g>
+
+<g fill="none" stroke="#40444b" stroke-opacity="1" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1,0,0,1,0,1.5)"
+font-family="Noto Sans" font-size="10" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="none" stroke="#fcfcfc" stroke-opacity="1" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1,0,0,1,0,0)"
+font-family="Noto Sans" font-size="10" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="none" stroke="#fcfcfc" stroke-opacity="1" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(2.38095,0,0,2.38095,0,0)"
+font-family="Noto Sans" font-size="10" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M7.5,10.5 L10.5,7.5 L13.5,10.5 L10.5,13.5 L7.5,10.5"/>
+</g>
+
+<g fill="none" stroke="#fcfcfc" stroke-opacity="1" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1,0,0,1,0,0)"
+font-family="Noto Sans" font-size="10" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+font-family="Noto Sans" font-size="10" font-weight="400" font-style="normal" 
+>
+</g>
+</g>
+</svg>

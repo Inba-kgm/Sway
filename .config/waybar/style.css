@@ -1,0 +1,82 @@
+* {
+    font-family: "JetBrainsMono Nerd Font", monospace;
+    font-size: 13px;
+    border: none;
+    border-radius: 0;
+    min-height: 0;
+}
+
+
+#workspaces button {
+    padding: 0 10px;
+    background: transparent;
+    color: #4a5568;
+    border-bottom: 2px solid transparent;
+    transition: all 0.2s ease;
+}
+
+window#waybar {
+    background: rgba(0, 0, 0, 0.7); /* Transparent black */
+    border: 2px solid #0e87cc;     /* Your signature green border */
+    border-radius: 10px;           /* Matches your windows */
+    margin: 3px 7px;              /* Makes it "float" away from edges */
+    font-family: "JetBrains Mono", "monospace";
+    font-size: 14px;
+}
+
+#workspaces button.focused {
+    background: #0e87cc;
+    color: #000000;
+    border-radius: 5px;
+}
+
+#clock, #battery, #cpu, #memory {
+    color: #0e87cc;
+    padding: 0 10px;
+}
+
+#workspaces button:hover {
+    background: rgba(0,255,159,0.08);
+    color: #00d4ff;
+}
+
+#clock {
+    color: #00d4ff;
+    text-shadow: 0 0 10px #00d4ff;
+    padding: 0 18px;
+    letter-spacing: 1px;
+}
+
+#cpu    { color: #00ff9f; padding: 0 8px; }
+#memory { color: #ff0080; padding: 0 8px; }
+#battery { color: #00d4ff; padding: 0 8px; }
+#battery.warning  { color: #ffb800; }
+#battery.critical { color: #ff0080; text-shadow: 0 0 8px #ff0080; }
+#network   { color: #0e87cc; padding: 0 8px; }
+#pulseaudio { color: #c0caf5; padding: 0 8px; }
+#tray { padding: 0 8px; }
+
+tooltip {
+    background: rgba(10,14,26,0.97);
+    border: 1px solid #0e87cc;
+    color: #c0caf5;
+}
+/* Bluetooth Styling for Rudra */
+#bluetooth { 
+    color: #00d4ff; /* Matching your battery/cool blue theme */
+    padding: 0 8px; 
+}
+
+#bluetooth.connected { 
+    color: #0e87cc; /* Changes to neon green when connected, matching CPU/Network */
+    text-shadow: 0 0 5px rgba(0, 255, 159, 0.5);
+}
+
+#bluetooth.disabled { 
+    color: #565f89; /* Dimmed/Gray-blue when off */
+}
+
+/* Optional: Subtle pulse if you're actively scanning */
+#bluetooth.discoverable {
+    color: #ffb800; 
+}

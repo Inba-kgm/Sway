@@ -1,0 +1,19 @@
+color=0a0e1a
+bs-hl-color=ff0080
+key-hl-color=00ff9f
+ring-color=00ff9f
+ring-ver-color=00d4ff
+ring-wrong-color=ff0080
+inside-color=0a0e1a
+inside-ver-color=0a0e1a
+inside-wrong-color=0a0e1a
+line-color=0a0e1a
+text-color=00ff9f
+text-ver-color=00d4ff
+text-wrong-color=ff0080
+separator-color=00000000
+indicator-radius=80
+indicator-thickness=4
+font=JetBrainsMono Nerd Font
+show-failed-attempts
+indicator-idle-visible

@@ -1,0 +1,10 @@
+width=520
+height=320
+location=center
+show=drun
+prompt=⚡ run://
+filter_rate=100
+allow_markup=true
+no_actions=true
+insensitive=true
+gtk_dark=true
